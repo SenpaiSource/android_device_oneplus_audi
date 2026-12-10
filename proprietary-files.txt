@@ -1831,6 +1831,9 @@ odm/firmware/ufs/SKhynix-HN8T274EJKX130.bin
 odm/firmware/ufs/move_target_ufs_fw_to_oplusreserve1.sh
 odm/firmware/ufs/ufs_version_config.xml
 
+# Vibrator from avalon
+my_product/etc/vibrator/effect_waveform_override.xml:odm/etc/vibrator/effect_waveform_override.xml;TRYSRCFIRST|d5c3acd3e836bd75bee3529d4d111e65b551367b
+
 # Vibrator
 my_product/etc/vibrator/effect2waveform.xml:odm/etc/vibrator/effect2waveform.xml;TRYSRCFIRST
 my_product/etc/vibrator/effect_waveform.xml:odm/etc/vibrator/effect_waveform.xml;TRYSRCFIRST
