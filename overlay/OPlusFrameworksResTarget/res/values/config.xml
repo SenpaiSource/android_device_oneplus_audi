@@ -133,9 +133,6 @@
     <integer name="config_stableDeviceDisplayWidth">1240</integer>
     <integer name="config_stableDeviceDisplayHeight">2772</integer>
 
-    <!-- Whether to use Richtap vibration -->
-    <bool name="config_usesRichtapVibration">true</bool>
-
     <!-- Whether to use LiveTap vibration. -->
     <bool name="config_usesLivetapVibration">true</bool>
 
